@@ -1,11 +1,11 @@
-# 👨‍💻 Caique Mendes
+# Caique Mendes
 
 Desenvolvedor Fullstack com foco em backend, atuando com Node.js, NestJS, Java e PostgreSQL.  
 Experiência com APIs REST, cloud (AWS), Docker e CI/CD em projetos reais.
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 **Backend:** Node.js, NestJS, Java (Spring Boot)  
 **Frontend:** React, Next.js, JavaScript  
@@ -14,7 +14,7 @@ Experiência com APIs REST, cloud (AWS), Docker e CI/CD em projetos reais.
 
 ---
 
-## 📌 Projetos em Destaque
+## Projetos em Destaque
 
 🔹 [Projeto-node](https://github.com/CaiqueM013/Projeto-node)  
 Sistema backend de gestão de chamados com Node.js, PostgreSQL e arquitetura em camadas.
@@ -27,7 +27,7 @@ Automação e monitoramento com Linux, scripts e AWS.
 
 ---
 
-## 📈 Atualmente
+## Atualmente
 
 - Atuando como estagiário Fullstack na Kempetro  
 - Evoluindo em backend com NestJS e arquitetura de sistemas  
@@ -35,6 +35,6 @@ Automação e monitoramento com Linux, scripts e AWS.
 
 ---
 
-## 📫 Contato
+## Contato
 
 🔗 LinkedIn: https://linkedin.com/in/caiquemendes-
