@@ -1,7 +1,7 @@
 # Caique Mendes
 
-Desenvolvedor Fullstack com foco em backend, atuando com Node.js, NestJS, Java e PostgreSQL.  
-Experiência com APIs REST, cloud (AWS), Docker e CI/CD em projetos reais.
+Desenvolvedor Fullstack com foco em backend, com experiência prática em Node.js, NestJS, Java e PostgreSQL.
+Atuo no desenvolvimento de APIs REST, integração com bancos relacionais e soluções em cloud com AWS, Docker e CI/CD.
 
 ---
 
@@ -16,25 +16,26 @@ Experiência com APIs REST, cloud (AWS), Docker e CI/CD em projetos reais.
 
 ## Projetos em Destaque
 
-🔹 [Projeto-node](https://github.com/CaiqueM013/Projeto-node)  
-Sistema backend de gestão de chamados com Node.js, PostgreSQL e arquitetura em camadas.
+### [helpdesk-backend](https://github.com/CaiqueM013/helpdesk-backend)
+Backend de sistema de gestão de chamados com Node.js, autenticação, integração com PostgreSQL e organização em camadas.
 
-🔹 [Project-Docker](https://github.com/CaiqueM013/Project-Docker)  
-Infraestrutura AWS com Load Balancer, Auto Scaling e monitoramento.
+### [Project-Docker](https://github.com/CaiqueM013/Project-Docker)
+Projeto de infraestrutura em AWS com Load Balancer, Auto Scaling, monitoramento e boas práticas de deploy.
 
-🔹 [Atividade-Linux-AWS-Compass-UOL](https://github.com/CaiqueM013/Atividade-Linux-AWS-Compass-UOL)  
-Automação e monitoramento com Linux, scripts e AWS.
+### [Atividade-Linux-AWS-Compass-UOL](https://github.com/CaiqueM013/Atividade-Linux-AWS-Compass-UOL)
+Automação, monitoramento e administração de ambiente Linux com scripts e recursos AWS.
 
 ---
 
-## Atualmente
+## Experiência Atual
 
-- Atuando como estagiário Fullstack na Kempetro  
-- Evoluindo em backend com NestJS e arquitetura de sistemas  
-- Estudando boas práticas de escalabilidade e segurança  
+- Estagiário de Desenvolvimento Fullstack na Kempetro
+- Atuação com NestJS, NextJS, APIs REST e manutenção de sistemas
+- Evoluindo em arquitetura de sistemas, escalabilidade e segurança
 
 ---
 
 ## Contato
 
-🔗 LinkedIn: https://linkedin.com/in/caiquemendes-
+- LinkedIn: https://linkedin.com/in/caiquemendes-
+- Email: caiquemendes013@hotmail.com
